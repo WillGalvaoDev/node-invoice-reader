@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# metaswarm runs agy with a minimal environment that lacks USERPROFILE, which agy needs on Windows.
+# Rebuild it from HOME (already passed), then run the real agy. No other variable is added.
+self="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Read the list first: exec inside a `while read` loop would hand agy the loop's stdin, not the prompt.
+mapfile -t candidates < <(type -aP agy)
+for candidate in "${candidates[@]}"; do
+  [ "$(cd "$(dirname "$candidate")" && pwd)" = "$self" ] && continue
+  export USERPROFILE="${USERPROFILE:-$(cygpath -w "$HOME")}"
+  exec "$candidate" "$@"
+done
+echo "agy not found on PATH" >&2
+exit 127

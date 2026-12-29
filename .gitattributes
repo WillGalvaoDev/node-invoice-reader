@@ -1,1 +1,4 @@
 *.pdf binary
+*.sh text eol=lf
+.husky/pre-push text eol=lf
+.metaswarm/win-bin/* text eol=lf
