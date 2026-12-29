@@ -1,6 +1,6 @@
 # Backlog de Engenharia — DocScan
 
-> **Proposta de evolução — 2026-11-27:** consultar o [novo plano incremental](reformulacao-plano.md) e a [arquitetura proposta](reformulacao-arquitetura.md). A reformulação aguarda aprovação; este backlog mantém o histórico e os status anteriores. A proposta não autoriza implementação nem reabre correções já concluídas.
+> **Proposta de evolução — 2026-11-27:** consultar o [novo plano incremental](reformulacao-plano.md) e a [arquitetura proposta](reformulacao-arquitetura.md). A implementação do piloto foi aprovada em 2026-12-28 e segue o [roadmap](roadmap-implementacao-piloto.md); este backlog mantém o histórico e os status anteriores. A reformulação não reabre correções já concluídas.
 
 **Origem:** `docs/auditoria-tecnica.md` (branch `audit/claude-review`, HEAD `71e45ed`)
 **Natureza:** plano de execução derivado da auditoria. Nenhum problema novo foi introduzido — cada tarefa referencia os itens de origem.

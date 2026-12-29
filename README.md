@@ -1,6 +1,6 @@
 # DocScan
 
-> **Architecture proposal (2026-11-27, pending approval):** [new scope and architecture](docs/reformulacao-arquitetura.md), [current-system diagnosis](docs/reformulacao-diagnostico.md), and [evaluation and incremental implementation plan](docs/reformulacao-plano.md) (Portuguese). These documents propose XML/native PDF/OCR extraction and selective product entity resolution. The implementation described below is unchanged.
+> **Architecture proposal (2026-11-27, approved 2026-12-28, in progress):** [new scope and architecture](docs/reformulacao-arquitetura.md), [current-system diagnosis](docs/reformulacao-diagnostico.md), and [evaluation and incremental implementation plan](docs/reformulacao-plano.md) (Portuguese). These documents propose XML/native PDF/OCR extraction and selective product entity resolution. The implementation described below is still the current one.
 
 **English** | [Português (Brasil)](README.pt-BR.md)
 

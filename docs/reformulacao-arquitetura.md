@@ -4,7 +4,7 @@ Data da pesquisa: 2026-11-27. Estado: **fluxo de decisão definido pelo respons�
 
 Leitura complementar: [diagnóstico do código](reformulacao-diagnostico.md) e [avaliação e implementação incremental](reformulacao-plano.md).
 
-Sequência executável do recorte gratuito: [roadmap detalhado de implementação do piloto](roadmap-implementacao-piloto.md). O fluxo está definido; o roadmap ainda não autoriza mudanças de código.
+Sequência executável do recorte gratuito: [roadmap detalhado de implementação do piloto](roadmap-implementacao-piloto.md). O fluxo está definido; a implementação foi aprovada em 2026-12-28.
 
 Contratos e critérios refinados: [especificação técnica do piloto](especificacao-tecnica-piloto.md). Seus detalhes fecham as alternativas técnicas do roadmap, sem autorizar implementação.
 

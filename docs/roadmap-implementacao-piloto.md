@@ -1,12 +1,12 @@
 # DocScan — roadmap de implementação do novo piloto
 
-**Versão:** 1.1 · **Data:** 2026-11-27 · **Estado:** planejamento concluído; implementação não iniciada e aguardando aprovação.
+**Versão:** 1.1 · **Data:** 2026-11-27 · **Estado:** planejamento concluído; implementação aprovada pelo responsável em 2026-12-28 e em andamento (NP-00.1 DONE; demais tarefas PENDING).
 
 **Objetivo:** entregar um piloto gratuito de portfólio que extrai documentos por parsing/OCR, resolve produtos por regras e Gemini, automatiza decisões elegíveis e encaminha somente as exceções para revisão humana, preservando integridade, isolamento e auditoria.
 
 Documentos de origem: [arquitetura e fluxo definido](reformulacao-arquitetura.md), [diagnóstico da implementação](reformulacao-diagnostico.md) e [estratégia de avaliação](reformulacao-plano.md). Este roadmap detalha a execução do recorte gratuito e substitui R0–R7 como sequência de trabalho **do piloto**; os experimentos comerciais daquele plano permanecem referência futura. Os históricos M/P/DP não são reclassificados.
 
-**Refinamento v1.1:** a [especificação técnica do piloto](especificacao-tecnica-piloto.md) complementa cada tarefa com contratos, campos, constraints, estados, algoritmos, limites e 40 cenários de aceite identificados. Ler Trabalho/Aceite junto com as seções vinculadas e a matriz C12. Detalhes técnicos fechados nessa especificação substituem alternativas abertas deste roadmap; o fluxo e a restrição de ferramentas gratuitas permanecem. Todos os itens de implementação continuam PENDING.
+**Refinamento v1.1:** a [especificação técnica do piloto](especificacao-tecnica-piloto.md) complementa cada tarefa com contratos, campos, constraints, estados, algoritmos, limites e 40 cenários de aceite identificados. Ler Trabalho/Aceite junto com as seções vinculadas e a matriz C12. Detalhes técnicos fechados nessa especificação substituem alternativas abertas deste roadmap; o fluxo e a restrição de ferramentas gratuitas permanecem. O status de cada tarefa é registrado em sua seção; sem registro, ela está PENDING.
 
 ## 1. Contrato da entrega
 
@@ -84,6 +84,8 @@ flowchart LR
 ## 4. Marco NP-00 — estabelecer a base executável
 
 ### NP-00.1 — Fotografar o estado e proteger a demo existente
+
+**Status:** DONE em 2026-12-28 — [evidência](evidence/NP-00.md).
 
 **Especificação vinculada:** [C01](especificacao-tecnica-piloto.md#c01), [C12](especificacao-tecnica-piloto.md#c12); [cenário de aceite da tarefa](especificacao-tecnica-piloto.md#c12).
 
@@ -514,4 +516,4 @@ As tarefas técnicas não dependentes continuam avançando quando houver bloquei
 | D09 Rejeição implica cadastro | NP-05.3, NP-07.2 |
 | D10 Consumo sem tentativa individual | NP-05.4 |
 
-**Estado de entrega deste documento:** roadmap detalhado salvo; nenhum item de implementação iniciado por esta solicitação. A próxima ação é a aprovação do início da implementação, seguida de NP-00, sem necessidade de repetir a investigação arquitetural já registrada.
+**Estado de entrega deste documento:** roadmap detalhado salvo; NP-00.1 concluída. A próxima ação é NP-00.2, sem necessidade de repetir a investigação arquitetural já registrada.
