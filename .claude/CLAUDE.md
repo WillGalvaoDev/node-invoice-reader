@@ -90,10 +90,12 @@ Evite:
 
 A ordem de precedência é:
 
-1.  backlog-engenharia.md
-2.  auditoria-tecnica.md
-3.  documentação da arquitetura
-4.  código-fonte
+1.  para o piloto v2: especificacao-tecnica-piloto.md nos detalhes
+    técnicos e roadmap-implementacao-piloto.md no escopo, ordem e status
+2.  backlog-engenharia.md
+3.  auditoria-tecnica.md
+4.  documentação da arquitetura
+5.  código-fonte
 
 Se existir conflito:
 
