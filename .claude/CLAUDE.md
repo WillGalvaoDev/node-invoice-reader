@@ -56,6 +56,14 @@ Ela apenas:
 Toda decisão que possa alterar identidade de produtos deve permanecer
 determinística ou exigir confirmação humana.
 
+Exceção do piloto v2 (decisão do responsável em 2026-12-28): a associação
+ou o cadastro proposto pela IA pode ser aceito sem confirmação humana
+somente quando a política determinística versionada validar evidências e
+atributos obrigatórios, a flag correspondente estiver ligada e a versão
+tiver avaliação aprovada. Qualquer outro caso exige revisão humana. A
+confiança declarada pelo modelo nunca autoriza uma decisão. Ver
+`docs/politica-piloto-stationery-v1.md`.
+
 ------------------------------------------------------------------------
 
 # Filosofia de Engenharia
@@ -82,10 +90,12 @@ Evite:
 
 A ordem de precedência é:
 
-1.  backlog-engenharia.md
-2.  auditoria-tecnica.md
-3.  documentação da arquitetura
-4.  código-fonte
+1.  para o piloto v2: especificacao-tecnica-piloto.md nos detalhes
+    técnicos e roadmap-implementacao-piloto.md no escopo, ordem e status
+2.  backlog-engenharia.md
+3.  auditoria-tecnica.md
+4.  documentação da arquitetura
+5.  código-fonte
 
 Se existir conflito:
 

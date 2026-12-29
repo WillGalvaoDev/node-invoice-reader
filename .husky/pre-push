@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+# metaswarm pre-push: lint, typecheck and the coverage gate. Any failure blocks the push.
+set -e
+npm run lint
+npm run typecheck
+npm run test:coverage

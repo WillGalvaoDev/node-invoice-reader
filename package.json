@@ -25,7 +25,9 @@
     "web:build": "npm --prefix web run build",
     "web:test": "npm --prefix web test",
     "web:test:e2e": "npm --prefix web run test:e2e",
-    "render:build": "npm run prisma:generate && npm run build && npm run web:install && npm run web:build && npx prisma migrate deploy"
+    "render:build": "npm run prisma:generate && npm run build && npm run web:install && npm run web:build && npx prisma migrate deploy",
+    "test:coverage": "node scripts/coverage-gate.mjs",
+    "prepare": "husky || exit 0"
   },
   "keywords": [],
   "author": "",
@@ -38,7 +40,9 @@
     "@types/multer": "^2.2.0",
     "@types/node": "^25.9.4",
     "@types/pdfkit": "^0.17.6",
+    "@vitest/coverage-v8": "^4.1.11",
     "eslint": "^10.8.1",
+    "husky": "^9.1.7",
     "prisma": "^7.8.0",
     "tsx": "^4.22.4",
     "typescript": "^6.0.3",

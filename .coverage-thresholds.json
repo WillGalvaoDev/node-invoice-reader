@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Pisos de cobertura medidos em 2026-12-28 (docs/evidence/NP-00.md). Só podem subir: quando a cobertura aumentar, eleve o valor; nunca o reduza sem decisão do responsável. thresholds vale para o backend e overrides.web para a interface.",
+  "thresholds": {
+    "lines": 86.2,
+    "branches": 77.99,
+    "functions": 83.52,
+    "statements": 84.69
+  },
+  "overrides": {
+    "web": {
+      "lines": 94.49,
+      "branches": 80.41,
+      "functions": 96.69,
+      "statements": 91.74
+    }
+  },
+  "enforcement": {
+    "command": "node scripts/coverage-gate.mjs",
+    "blockPRCreation": true,
+    "blockTaskCompletion": true,
+    "description": "Orchestrator agents MUST check coverage against these thresholds before marking any task complete or creating a PR. If coverage drops below any threshold, the task fails."
+  }
+}

@@ -7,3 +7,15 @@ tmp/
 __pycache__/
 web/test-results/
 web/playwright-report/
+
+# metaswarm
+coverage/
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.beads/beads.db
+.beads/daemon.*
+.beads/temp/
+.beads/context/
+.beads/plans/
