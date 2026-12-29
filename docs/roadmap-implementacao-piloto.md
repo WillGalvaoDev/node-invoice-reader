@@ -1,6 +1,6 @@
 # DocScan — roadmap de implementação do novo piloto
 
-**Versão:** 1.1 · **Data:** 2026-11-27 · **Estado:** planejamento concluído; implementação aprovada pelo responsável em 2026-12-28 e em andamento (NP-00.1 DONE; demais tarefas PENDING).
+**Versão:** 1.1 · **Data:** 2026-11-27 · **Estado:** planejamento concluído; implementação aprovada pelo responsável em 2026-12-28 e em andamento (NP-00.1 e NP-00.2 DONE; demais tarefas PENDING).
 
 **Objetivo:** entregar um piloto gratuito de portfólio que extrai documentos por parsing/OCR, resolve produtos por regras e Gemini, automatiza decisões elegíveis e encaminha somente as exceções para revisão humana, preservando integridade, isolamento e auditoria.
 
@@ -96,6 +96,8 @@ flowchart LR
 **Aceite:** relatório reproduzível, com comandos e resultados; nenhuma garantia herdada declarada sem identificar sua evidência; cenário de confirmação/rejeição legado preservado até o corte.
 
 ### NP-00.2 — Fixar o recorte de domínio e limites
+
+**Status:** DONE em 2026-12-28 — [evidência](evidence/NP-00.md) e [política](politica-piloto-stationery-v1.md).
 
 **Especificação vinculada:** [C05](especificacao-tecnica-piloto.md#c05), [C06](especificacao-tecnica-piloto.md#c06), [C07](especificacao-tecnica-piloto.md#c07); [cenário de aceite da tarefa](especificacao-tecnica-piloto.md#c12).
 
@@ -516,4 +518,4 @@ As tarefas técnicas não dependentes continuam avançando quando houver bloquei
 | D09 Rejeição implica cadastro | NP-05.3, NP-07.2 |
 | D10 Consumo sem tentativa individual | NP-05.4 |
 
-**Estado de entrega deste documento:** roadmap detalhado salvo; NP-00.1 concluída. A próxima ação é NP-00.2, sem necessidade de repetir a investigação arquitetural já registrada.
+**Estado de entrega deste documento:** roadmap detalhado salvo; NP-00.1 e NP-00.2 concluídas. A próxima ação é NP-00.3, sem necessidade de repetir a investigação arquitetural já registrada.

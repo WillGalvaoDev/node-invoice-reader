@@ -56,6 +56,14 @@ Ela apenas:
 Toda decisão que possa alterar identidade de produtos deve permanecer
 determinística ou exigir confirmação humana.
 
+Exceção do piloto v2 (decisão do responsável em 2026-12-28): a associação
+ou o cadastro proposto pela IA pode ser aceito sem confirmação humana
+somente quando a política determinística versionada validar evidências e
+atributos obrigatórios, a flag correspondente estiver ligada e a versão
+tiver avaliação aprovada. Qualquer outro caso exige revisão humana. A
+confiança declarada pelo modelo nunca autoriza uma decisão. Ver
+`docs/politica-piloto-stationery-v1.md`.
+
 ------------------------------------------------------------------------
 
 # Filosofia de Engenharia
