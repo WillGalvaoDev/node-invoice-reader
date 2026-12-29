@@ -2,10 +2,10 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$comment": "Pisos de cobertura medidos em 2026-12-28 (docs/evidence/NP-00.md). Só podem subir: quando a cobertura aumentar, eleve o valor; nunca o reduza sem decisão do responsável. thresholds vale para o backend e overrides.web para a interface.",
   "thresholds": {
-    "lines": 86.1,
-    "branches": 77.82,
-    "functions": 83.41,
-    "statements": 84.58
+    "lines": 86.2,
+    "branches": 77.99,
+    "functions": 83.52,
+    "statements": 84.69
   },
   "overrides": {
     "web": {
