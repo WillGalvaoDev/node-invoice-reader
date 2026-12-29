@@ -6,15 +6,20 @@ import { join } from 'node:path';
 
 const root = join(import.meta.dirname, '..');
 const web = join(root, 'web');
-const { thresholds } = JSON.parse(readFileSync(join(root, '.coverage-thresholds.json'), 'utf8'));
+const { thresholds, overrides } = JSON.parse(readFileSync(join(root, '.coverage-thresholds.json'), 'utf8'));
 
-const limits = ['lines', 'branches', 'functions', 'statements'].map((name) => {
-  const value = thresholds?.[name];
-  if (typeof value !== 'number' || value < 0 || value > 100) {
-    throw new Error(`.coverage-thresholds.json: limite inválido para ${name}: ${value}`);
-  }
-  return `--coverage.thresholds.${name}=${value}`;
-});
+function limitsFor(values) {
+  return ['lines', 'branches', 'functions', 'statements'].map((name) => {
+    const value = values?.[name];
+    if (typeof value !== 'number' || value < 0 || value > 100) {
+      throw new Error(`.coverage-thresholds.json: limite inválido para ${name}: ${value}`);
+    }
+    return `--coverage.thresholds.${name}=${value}`;
+  });
+}
+
+const backendLimits = limitsFor(thresholds);
+const webLimits = limitsFor({ ...thresholds, ...overrides?.web });
 
 function run(cwd, args) {
   return new Promise((resolve) => {
@@ -27,7 +32,7 @@ function run(cwd, args) {
   });
 }
 
-function coverage(cwd, include, exclude) {
+function coverage(cwd, include, exclude, limits) {
   return run(cwd, [
     join(cwd, 'node_modules/vitest/vitest.mjs'),
     'run',
@@ -44,12 +49,12 @@ function coverage(cwd, include, exclude) {
 async function backend() {
   const build = await run(root, [join(root, 'node_modules/typescript/bin/tsc')]);
   if (build.code !== 0) return build;
-  return coverage(root, 'src/**/*.{ts,js}', ['src/generated/**', '**/*.spec.*', '**/*.d.ts']);
+  return coverage(root, 'src/**/*.{ts,js}', ['src/generated/**', '**/*.spec.*', '**/*.d.ts'], backendLimits);
 }
 
 const results = await Promise.all([
   backend().then((result) => ({ name: 'backend', ...result })),
-  coverage(web, 'src/**/*.{ts,tsx}', ['**/*.test.*', 'src/test/**', '**/*.d.ts'])
+  coverage(web, 'src/**/*.{ts,tsx}', ['**/*.test.*', 'src/test/**', '**/*.d.ts'], webLimits)
     .then((result) => ({ name: 'web', ...result })),
 ]);
 

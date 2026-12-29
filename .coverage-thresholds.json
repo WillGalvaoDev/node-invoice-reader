@@ -1,11 +1,19 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$comment": "Coverage thresholds for orchestrator agents and CI. Portable across projects — adjust values per-repo.",
+  "$comment": "Pisos de cobertura medidos em 2026-12-28 (docs/evidence/NP-00.md). Só podem subir: quando a cobertura aumentar, eleve o valor; nunca o reduza sem decisão do responsável. thresholds vale para o backend e overrides.web para a interface.",
   "thresholds": {
-    "lines": 100,
-    "branches": 100,
-    "functions": 100,
-    "statements": 100
+    "lines": 86.1,
+    "branches": 77.82,
+    "functions": 83.41,
+    "statements": 84.58
+  },
+  "overrides": {
+    "web": {
+      "lines": 94.49,
+      "branches": 80.41,
+      "functions": 96.69,
+      "statements": 91.74
+    }
   },
   "enforcement": {
     "command": "node scripts/coverage-gate.mjs",

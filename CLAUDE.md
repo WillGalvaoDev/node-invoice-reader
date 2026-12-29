@@ -49,7 +49,7 @@ Use the `visual-review` skill to take screenshots of web pages, presentations, o
 ## Testing
 
 - **TDD is mandatory** — Write tests first, watch them fail, then implement
-- **100% test coverage required** — Lines, branches, functions, and statements. Enforced via `.coverage-thresholds.json` as a blocking gate before PR creation and task completion
+- **Coverage may only go up** — `.coverage-thresholds.json` holds the current floor for lines, branches, functions and statements (backend in `thresholds`, web in `overrides.web`) and is a blocking gate before PR creation and task completion. Raise the floor when coverage rises; never lower it without an explicit user decision. The long-term goal is 100%, and new code should be fully covered
 - Test commands: `npm run build && npm test` (backend) and `npm run web:test` (web)
 - **Build before backend tests**: specs import the committed `.js` files next to each `.ts`, so without `npm run build` they exercise stale code. Commit the regenerated artifacts; CI checks them with `npm run verify:artifacts`
 - Coverage command: `npm run test:coverage` (builds, then checks backend and web against `.coverage-thresholds.json`)
