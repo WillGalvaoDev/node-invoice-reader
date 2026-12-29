@@ -1,5 +1,7 @@
 # DocScan — visão técnica para portfólio
 
+> **Evolução em análise — 2026-11-27:** a [proposta de reformulação](reformulacao-arquitetura.md) descreve o futuro pretendido, ainda não implementado. O [diagnóstico atual](reformulacao-diagnostico.md) detalha as garantias e seus limites, inclusive a auditoria pós-commit best-effort. Esta página continua descrevendo a demonstração existente.
+
 Demonstração de um backend com IA em que **a IA nunca é fonte de verdade**: ela extrai dados e sugere similaridade; tudo que altera estoque passa por regras determinísticas, transação e, quando muda a identidade de um produto, por decisão humana. Dados da demonstração são sintéticos e sem valor fiscal.
 
 ## Fluxo

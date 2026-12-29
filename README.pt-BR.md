@@ -1,5 +1,7 @@
 # DocScan
 
+> **Reformulação proposta (2026-11-27, aguardando aprovação):** [novo escopo e arquitetura](docs/reformulacao-arquitetura.md), [diagnóstico do projeto atual](docs/reformulacao-diagnostico.md) e [avaliação e plano incremental](docs/reformulacao-plano.md). A proposta prioriza XML, texto nativo e OCR, com resolução seletiva de produtos. A implementação descrita abaixo permanece inalterada.
+
 [English](README.md) | **Português (Brasil)**
 
 **Entrada de mercadorias a partir da nota fiscal, com IA que lê e uma pessoa que decide.**
